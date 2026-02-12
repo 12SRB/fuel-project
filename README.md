@@ -8,7 +8,7 @@ Repository: https://github.com/12SRB/fuel-project
 
 ## 📌 Project Overview
 
-This project is a backend API service built using **Django** and **Django REST Framework**.
+This project is a backend API service built using **Django** and **Django REST Framework**
 
 It calculates:
 
