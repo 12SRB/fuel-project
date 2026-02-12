@@ -139,7 +139,15 @@ http://127.0.0.1:8000/api/route/?start=New%20York&end=Chicago
 }
 ```
 
----
+# Environment Variable Required:
+
+Set your OpenRouteService API key before running the project:
+
+Windows:
+setx ORS_API_KEY your_api_key
+
+Mac/Linux:
+export ORS_API_KEY=your_api_key
 
 ## 🚘 Business Logic Assumptions
 
